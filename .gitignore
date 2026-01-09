@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+venv/
+env/
+ENV/
+
+# Model cache - NEVER commit these
+backend/models_cache/
+models_cache/
+*.caffemodel
+*.task
+*.pth
+*.h5
+*.onnx
+*.pb
+*.safetensors
+*.bin
+
+# HuggingFace cache
+huggingface/
+.cache/
+
+# User uploads
+backend/uploads/
+uploads/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Test files
+*.log
+
+test_data/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Lock files (we use npm, ignore others)
+pnpm-lock.yaml
+yarn.lock
+
+# Testing
+/coverage
+
+# Misc
+*.pem
